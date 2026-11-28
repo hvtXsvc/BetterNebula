@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CA2255;CS8019</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <Publicize Include="Nebula" />
+    <Publicize Include="NebulaAPI" />
+    <Publicize Include="Script.Plan17-Addon" />
+    <Publicize Include="Plan17-Addon" />
+  </ItemGroup>
+
+  <Target Name="AddGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <_LibDlls Include=".\Libs\*.dll" Exclude=".\Libs\dobby.dll;.\Libs\LibCpp2IL.dll;.\Libs\Plan17-Addon.dll" />
+      <Reference Include="@(_LibDlls->'%(FileName)')">
+        <HintPath>%(FullPath)</HintPath>
+        <Private>false</Private>
+      </Reference>
+    </ItemGroup>
+  </Target>
+
+  <ItemGroup>
+    <Reference Include="Script.Plan17-Addon">
+      <HintPath>$(MSBuildThisFileDirectory)Libs\Plan17-Addon.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Scripts\Utilities\" />
+  </ItemGroup>
+
+</Project>
