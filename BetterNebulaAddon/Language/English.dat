@@ -79,5 +79,11 @@
 "ui.waitupdate" : "The update will start shortly. The game will exit automatically. Please wait."
 "ui.betternebula.updatesuccess" : "BetterNebula update completed. The new version is installed."
 "ui.betternebula.updatefailed" : "BetterNebula update failed. Check BetterNebula.log or the BepInEx log for details."
+"ui.betternebula.updating" : "Updating BetterNebula"
+"ui.betternebula.preparingupdate" : "Preparing update..."
+"ui.betternebula.fetchingmanifest" : "Fetching update manifest..."
+"ui.betternebula.downloading" : "Downloading update files..."
+"ui.betternebula.verifying" : "Verifying update files..."
+"ui.betternebula.cancelling" : "Cancelling update..."
 
  

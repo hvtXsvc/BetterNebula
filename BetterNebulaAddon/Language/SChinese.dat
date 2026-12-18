@@ -42,6 +42,12 @@
 "ui.waitupdate" : "更新将会稍后开始，届时游戏将自动退出，请耐心等待。"
 "ui.betternebula.updatesuccess" : "更好的星云更新完成，新版本已安装。"
 "ui.betternebula.updatefailed" : "更好的星云更新失败，请查看 BetterNebula.log 或 BepInEx 日志。"
+"ui.betternebula.updating" : "正在更新更好的星云"
+"ui.betternebula.preparingupdate" : "正在准备更新..."
+"ui.betternebula.fetchingmanifest" : "正在获取更新清单..."
+"ui.betternebula.downloading" : "正在下载更新文件..."
+"ui.betternebula.verifying" : "正在校验更新文件..."
+"ui.betternebula.cancelling" : "正在取消更新..."
 
 # Disconnect Notifier
 

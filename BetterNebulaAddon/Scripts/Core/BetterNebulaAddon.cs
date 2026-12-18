@@ -27,7 +27,7 @@ namespace BetterNebula;
 public static class BetterNebulaAddon
 {
     static bool initialized;
-    public const string AddonVersion = "0.7.5";
+    public const string AddonVersion = "0.8.0";
     internal static void Initialize()
     {
         if (initialized) return;

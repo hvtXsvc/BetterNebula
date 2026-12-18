@@ -1,0 +1,24 @@
+{
+  "version": "0.8.0",
+  "updatedAt": "2026-12-18",
+  "files": [
+    {
+      "name": "BetterNebulaAddon.zip",
+      "size": 451658,
+      "sha256": "cbfd4238e092674caecdd3cf7203f441aedb6e281f83c58d4c6b704c8a77cd86",
+      "url": "/betternebula/BetterNebulaAddon.zip"
+    },
+    {
+      "name": "BetterNebulaUpdatePatcher.dll",
+      "size": 9728,
+      "sha256": "d55c11c4c81ac343313bc5b34d6c36683ffeec685a20ea31a7d6d30a1be31985",
+      "url": "/betternebula/BetterNebulaUpdatePatcher.dll"
+    },
+    {
+      "name": "Newtonsoft.Json.dll",
+      "size": 717736,
+      "sha256": "8578242aad5c0394787640ea97a73c6af33cf8d0d0492e00a7735e30443cc49c",
+      "url": "/betternebula/Newtonsoft.Json.dll"
+    }
+  ]
+}

@@ -79,5 +79,11 @@
 "ui.waitupdate" : "更新はまもなく開始され、ゲームは自動的に終了します。しばらくお待ちください。"
 "ui.betternebula.updatesuccess" : "BetterNebula の更新が完了しました。新しいバージョンがインストールされました。"
 "ui.betternebula.updatefailed" : "BetterNebula の更新に失敗しました。詳細は BetterNebula.log または BepInEx のログを確認してください。"
+"ui.betternebula.updating" : "BetterNebula を更新中"
+"ui.betternebula.preparingupdate" : "更新を準備しています..."
+"ui.betternebula.fetchingmanifest" : "更新マニフェストを取得しています..."
+"ui.betternebula.downloading" : "更新ファイルをダウンロードしています..."
+"ui.betternebula.verifying" : "更新ファイルを検証しています..."
+"ui.betternebula.cancelling" : "更新をキャンセルしています..."
 
  
