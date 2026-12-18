@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../BetterNebulaUpdatePatcher/BetterNebulaUpdatePatcher.csproj" Id="ea504373-cb02-4865-a5ae-25242733f133" />
+  <Project Path="BetterNebula.csproj" />
+</Solution>

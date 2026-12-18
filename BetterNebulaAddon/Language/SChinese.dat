@@ -1,0 +1,82 @@
+# PingDisplay
+
+"config.client.pingdisplay.enabled" : "延迟显示优化"
+"config.client.pingdisplay.latency" : "显示延迟"
+"config.client.pingdisplay.fps" : "显示帧率"
+"config.client.pingdisplay.server" : "显示服务器"
+"config.client.pingdisplay.room" : "显示房间号"
+"config.client.pingdisplay.host" : "显示房主"
+"config.client.pingdisplay.tint" : "优化显示为玩家颜色"
+"config.client.pingdisplay.label.latency" : "延迟"
+"config.client.pingdisplay.label.fps" : "帧率"
+"config.client.pingdisplay.label.server" : "服务器"
+"config.client.pingdisplay.label.room" : "房间"
+"config.client.pingdisplay.label.host" : "房主"
+"config.client.pingdisplay.label.local" : "本地"
+
+# AutoStartGame
+
+"config.client.autoStartGame" : "自动开始游戏"
+"config.client.autoKickMismatched" : "自动踢出不匹配玩家"
+"autostartgame.notify.kick" : "玩家 {player}不匹配<br>原因：<color=red>{reason}</color>，{seconds} 秒后踢出"
+"autostartgame.reason.waiting" : "认证中"
+"autostartgame.reason.unmatchedEpoch" : "NOS 纪元不同"
+"autostartgame.reason.unmatchedBuild" : "NOS 版本不匹配"
+"autostartgame.reason.unmatchedAddon" : "插件不匹配"
+"autostartgame.reason.uncertified" : "未安装 NOS 或认证超时"
+"autostartgame.reason.unmatchedVanilla" : "未安装 NOS"
+"autostartgame.reason.unknown" : "未知原因"
+
+# MiniMap
+
+"config.client.minimap" : "小地图"
+
+# UI & Graphics
+
+"ui.start.cancel" : "取消"
+"ui.graphics.fpsLimit" : "FPS上限"
+"ui.graphics.fpsUnlimited" : "无限制"
+"ui.DeadPlayerStatistics.gameinprocess" : "游戏进行中"
+"taskpanel.tip" : "<size=70%>按下 H 查看帮助。</size>"
+"ui.betternebula.needupdate" : "是否更新？<br><size=60%><color=#FF4D4F>%OLD%</color> => <color=#52C41A>%NEW%</color></size>"
+"ui.waitupdate" : "更新将会稍后开始，届时游戏将自动退出，请耐心等待。"
+"ui.betternebula.updatesuccess" : "更好的星云更新完成，新版本已安装。"
+"ui.betternebula.updatefailed" : "更好的星云更新失败，请查看 BetterNebula.log 或 BepInEx 日志。"
+
+# Disconnect Notifier
+
+"notifier.disconnectmsg.exit" : "<color=#%COLOR%>%NAME%</color> <color=red>主动离开</color>了游戏。 (%REA%)"
+"notifier.disconnectmsg.ban" : "<color=#%COLOR%>%NAME%</color> <color=#D32F2F>被封禁于该房间。</color> (%REA%)"
+"notifier.disconnectmsg.kick" : "<color=#%COLOR%>%NAME%</color> <color=#FF9800>被踢出了该房间。</color> (%REA%)"
+"notifier.disconnectmsg.disconnect" : "<color=#%COLOR%>%NAME%</color> <color=#FFC107>与服务器断开了连接。</color> (%REA%)"
+
+# Presence
+"presence.settings.display" : "客户端标识"
+"presence.settings.on" : "显示"
+"presence.settings.off" : "隐藏"
+"presence.clientTag" : "<color=#%COLOR%><size=1.3>更好的星云客户端 v%VERSION%</size></color>"
+
+# Room Lookup
+"ims.button" : "查房"
+"ims.title" : "查房"
+"ims.tab.ims" : "IMS"
+"ims.tab.star" : "星痕"
+"ims.empty" : "暂无房间"
+"ims.loading" : "读取中..."
+"ims.error" : "读取失败"
+"ims.refresh" : "刷新"
+"ims.note" : "备注："
+"ims.note.none" : "无"
+"ims.header.code" : "房间号"
+"ims.header.players" : "人数"
+"ims.header.state" : "状态"
+"ims.state.waiting" : "未开始"
+"ims.state.playing" : "已开始"
+"ims.star.empty" : "暂无内容"
+"ims.row.host" : "房主："
+"ims.copy.hint" : "点击复制房号"
+"ims.state.ended" : "已结束"
+
+ 
+
+ 

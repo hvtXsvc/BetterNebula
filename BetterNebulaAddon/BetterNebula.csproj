@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CA2255</NoWarn>
+    <AssemblyName>BetterNebula</AssemblyName>
+    <RootNamespace>BetterNebula</RootNamespace>
+    <NebulaRoot Condition="'$(NebulaRoot)' == ''">D:\Steam\steamapps\common\AmongUs Modding\NOS\星云3825+365.自动更新</NebulaRoot>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <Publicize Include="Nebula" />
+    <Publicize Include="NebulaAPI" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(NebulaRoot)\BepInEx\core\*.dll" Exclude="$(NebulaRoot)\BepInEx\core\dobby.dll;$(NebulaRoot)\BepInEx\core\LibCpp2IL.dll" Private="false" />
+    <Reference Include="$(NebulaRoot)\BepInEx\interop\*.dll" Private="false" />
+    <Reference Include="$(NebulaRoot)\BepInEx\nebula\Nebula.dll" Private="false" />
+    <Reference Include="$(NebulaRoot)\NebulaLibs\NebulaAPI.dll" Private="false" />
+  </ItemGroup>
+
+</Project>

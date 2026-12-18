@@ -1,0 +1,83 @@
+# PingDisplay
+
+"config.client.pingdisplay.enabled" : "Better Ping Display"
+"config.client.pingdisplay.latency" : "Show Latency"
+"config.client.pingdisplay.fps" : "Show FPS"
+"config.client.pingdisplay.server" : "Show Server"
+"config.client.pingdisplay.room" : "Show Room Code"
+"config.client.pingdisplay.host" : "Show Host"
+"config.client.pingdisplay.tint" : "Tint with Player Color"
+"config.client.pingdisplay.label.latency" : "Ping"
+"config.client.pingdisplay.label.fps" : "Fps"
+"config.client.pingdisplay.label.server" : "Server"
+"config.client.pingdisplay.label.room" : "Room"
+"config.client.pingdisplay.label.host" : "Host"
+"config.client.pingdisplay.label.local" : "Local"
+
+# AutoStartGame
+
+"config.client.autoStartGame" : "Auto Start Game"
+"config.client.autoKickMismatched" : "Auto Kick Mismatched"
+"autostartgame.notify.kick" : "Mismatched player {player}: {reason}, kicking in {seconds}s"
+"autostartgame.reason.waiting" : "certifying"
+"autostartgame.reason.unmatchedEpoch" : "NOS epoch mismatch"
+"autostartgame.reason.unmatchedBuild" : "NOS version/snapshot mismatch"
+"autostartgame.reason.unmatchedAddon" : "addon mismatch"
+"autostartgame.reason.uncertified" : "NOS not installed or handshake timeout"
+"autostartgame.reason.unmatchedVanilla" : "NOS not installed"
+"autostartgame.reason.unknown" : "unknown reason"
+
+# MiniMap
+
+"config.client.minimap" : "Mini Map"
+
+# UI & Graphics
+
+"ui.start.cancel" : "Cancel"
+"ui.graphics.fpsLimit" : "FPS Limit"
+"ui.graphics.fpsUnlimited" : "Unlimited"
+"ui.DeadPlayerStatistics.gameinprocess" : "Game is in process"
+"taskpanel.tip" : "<size=70%>Press H for help.</size>"
+
+# Disconnect Notifier
+
+"notifier.disconnectmsg.exit" : "<color=#%COLOR%>%NAME%</color> <color=red>left</color> the game. (%REA%)"
+"notifier.disconnectmsg.ban" : "<color=#%COLOR%>%NAME%</color> <color=#D32F2F>was banned from the lobby.</color> (%REA%)"
+"notifier.disconnectmsg.kick" : "<color=#%COLOR%>%NAME%</color> <color=#FF9800>was kicked from the lobby.</color> (%REA%)"
+"notifier.disconnectmsg.disconnect" : "<color=#%COLOR%>%NAME%</color> <color=#FFC107>disconnected from the server.</color> (%REA%)"
+
+# Presence
+"presence.settings.display" : "Client Tag"
+"presence.settings.on" : "Show"
+"presence.settings.off" : "Hide"
+"presence.clientTag" : "<color=#%COLOR%><size=1.3>BetterNebula Client v%VERSION%</size></color>"
+
+# Room Lookup
+"ims.button" : "Room Lookup"
+"ims.title" : "Room Lookup"
+"ims.tab.ims" : "IMS"
+"ims.tab.star" : "Star Mark"
+"ims.empty" : "No rooms"
+"ims.loading" : "Loading..."
+"ims.error" : "Failed to load"
+"ims.refresh" : "Refresh"
+"ims.note" : "Note: "
+"ims.note.none" : "None"
+"ims.header.code" : "Code"
+"ims.header.players" : "Players"
+"ims.header.state" : "State"
+"ims.state.waiting" : "Waiting"
+"ims.state.playing" : "Started"
+"ims.star.empty" : "Nothing here yet"
+"ims.row.host" : "Host: "
+"ims.copy.hint" : "Click to copy room code"
+"ims.state.ended" : "Ended"
+
+ 
+
+"ui.betternebula.needupdate" : "BetterNebula update available!<br>Update now?<br><size=50%><color=#FF4D4F>%OLD%</color> => <color=#52C41A>%NEW%</color></size>"
+"ui.waitupdate" : "The update will start shortly. The game will exit automatically. Please wait."
+"ui.betternebula.updatesuccess" : "BetterNebula update completed. The new version is installed."
+"ui.betternebula.updatefailed" : "BetterNebula update failed. Check BetterNebula.log or the BepInEx log for details."
+
+ 
